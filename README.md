@@ -10,7 +10,6 @@ Docente: Omar Castañeda Rodríguez.
 
 ## Resultados principales
 - Motor de reglas determinista: reproduce **600/600** notas y niveles de la BBDD.
-- ML directo sobre la BBDD no alcanza la meta (mejor modelo: 43.8 % de efectividad vs. meta 83.5 %): el problema está en los datos, no en el algoritmo.
 - Modelo final: extractor de evidencias por reglas + motor + derivación al auditor, con trazabilidad en SQLite (3FN).
 - Plataforma con 15 pruebas automáticas del prototipo; la puesta en marcha se recuperaría en ~1.7 meses (escenario del informe).
 
