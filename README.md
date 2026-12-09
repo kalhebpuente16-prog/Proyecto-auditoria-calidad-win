@@ -5,8 +5,7 @@
 Proyecto académico de **Big Data y Ciencia de Datos (Tecsup, 2026-II)**, docente Omar Castañeda Rodríguez.
 Autores: Adriano Bayona, Alvaro Ccesa, Noria Coronado y Kalheb Puente.
 
-🔗 **Demo en vivo:** https://auditoria-win-th2b.onrender.com/ (datos simulados; el plan gratuito de Render «duerme», el primer acceso puede tardar ~30 s)
-📄 **Informe completo:** [`docs/Informe_proyecto_WIN.pdf`](docs/Informe_proyecto_WIN.pdf)
+🔗 **Demo en vivo:** https://auditoria-win-th2b.onrender.com/ 
 
 ## Resultados principales (del informe)
 - Motor de reglas determinista: reproduce **600/600** notas y niveles de la BBDD.
