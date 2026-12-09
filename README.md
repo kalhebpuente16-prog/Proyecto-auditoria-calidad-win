@@ -47,7 +47,7 @@ Ver **DESPLIEGUE.md** (GitHub + Render, `Dockerfile` y `render.yaml` incluidos).
 
 ## Qué está validado
 - Motor de reglas = Excel (600/600). Base, historial, login/roles, pauta (mecánica), asesores y perfil: 19 pruebas automáticas.
-- **llamadas reales:** el extractor y la comparación con la pauta. Las conversaciones de ejemplo con distintas llamadas.
+- **Llamadas reales:** el extractor y la comparación con la pauta. Las conversaciones de ejemplo con distintas llamadas.
 - La transcripción en el navegador (Whisper) se implementó y valido con un audio real en el entorno de desarrollo.
 
 ## Cómo aprende y analiza el bot
