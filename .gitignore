@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+auditorias.db
+*.db-journal
+.env
+.venv/
+.venv-*/
+venv/
+node_modules/
+.idea/
+.vscode/
+.DS_Store
