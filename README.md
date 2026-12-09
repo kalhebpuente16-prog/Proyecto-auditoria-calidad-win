@@ -7,7 +7,7 @@ Autores: Adriano Bayona, Alvaro Ccesa, Noria Coronado y Kalheb Puente.
 
 🔗 **Demo en vivo:** https://auditoria-win-th2b.onrender.com/ 
 
-## Resultados principales (del informe)
+## Resultados principales
 - Motor de reglas determinista: reproduce **600/600** notas y niveles de la BBDD.
 - ML directo sobre la BBDD no alcanza la meta (mejor modelo: 43.8 % de efectividad vs. meta 83.5 %): el problema está en los datos, no en el algoritmo.
 - Modelo final: extractor de evidencias por reglas + motor + derivación al auditor, con trazabilidad en SQLite (3FN).
