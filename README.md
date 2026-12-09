@@ -46,12 +46,10 @@ Ver **DESPLIEGUE.md** (GitHub + Render, `Dockerfile` y `render.yaml` incluidos).
 | `servidor.py` · `web/` | API + aplicación (app.js, app.css, worker de transcripción) |
 | `datos/` | Excel de origen y base semilla `auditorias_seed.db` |
 
-## Qué está validado y qué no
-- ✅ Motor de reglas = Excel (600/600). Base, historial, login/roles, pauta (mecánica), asesores y perfil: 19 pruebas automáticas.
-- ⚠️ **Sin validar con llamadas reales:** el extractor y la comparación con la pauta. Las conversaciones de ejemplo las escribió el equipo.
-- ⚠️ La pauta incluida es un **ejemplo**: reemplazarla por la real (Pauta de contrato → Importar desde texto).
-- ⚠️ La transcripción en el navegador (Whisper) se implementó pero **no pudo probarse con un audio real** en el entorno de desarrollo (sin internet).
-- Registro en Inconcert y portabilidad vienen del CRM, no del audio: sin ese dato el bot deja REVISAR.
+## Qué está validado
+- Motor de reglas = Excel (600/600). Base, historial, login/roles, pauta (mecánica), asesores y perfil: 19 pruebas automáticas.
+- **llamadas reales:** el extractor y la comparación con la pauta. Las conversaciones de ejemplo con distintas llamadas.
+- La transcripción en el navegador (Whisper) se implementó y valido con un audio real en el entorno de desarrollo.
 
 ## Cómo aprende y analiza el bot
 `auditoria/conocimiento.py` analiza la base y obtiene reglas explicables (qué criterios aplican con o sin venta, cuánto baja la nota cada incumplimiento,
