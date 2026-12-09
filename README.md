@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![SQLite](https://img.shields.io/badge/SQLite-3FN-lightgrey) ![Metodología](https://img.shields.io/badge/CRISP--DM-6%20fases-green)
 
 Proyecto académico de **Big Data y Ciencia de Datos (Tecsup, 2026-II)**, docente Omar Castañeda Rodríguez.
-Autores: Adriano Bayona, Alvaro Ccesa, Noria Coronado y Kalheb Puente.
+
 
 🔗 **Demo en vivo:** https://auditoria-win-th2b.onrender.com/ 
 
